@@ -1,5 +1,11 @@
 # AshAiRag
 
+> [!WARNING]
+> **🚧 Draft / Work in progress — v0.1.0 scaffold.** API will change. Not
+> published to Hex. Depends on a pending [`Rag.VectorStore.Ash` PR](https://github.com/marcnnn/rag_ex/tree/feat/ash-vector-store)
+> upstream in `rag_ex` and uses a `path:` dep against a local fork in the
+> meantime. Use only for evaluation and feedback.
+
 Ash extension that adds a `rag` DSL block for declaring chunked,
 retrieval-augmented-generation-style storage on Ash resources.
 
